@@ -1,0 +1,12 @@
+{% extends 'loja/base.html' %}
+{% block conteudo %}
+<h2>Nossos produtos</h2>
+{% for p in produtos %}
+    <div class="produto">
+        <strong>{{ p.nome }}</strong> - R$ {{ p.preco }}<br>
+        {{ p.descricao }}
+    </div>
+{% empty %}
+    <p>Nenhum produto cadastrado.</p>
+{% endfor %}
+{% endblock %}

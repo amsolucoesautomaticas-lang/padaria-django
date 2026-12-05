@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Padaria da Maria</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #fdf6ec; color: #4a3520; }
+        header { background: #8b5a2b; color: white; padding: 15px 30px; }
+        header a { color: white; margin-right: 20px; text-decoration: none; font-weight: bold; }
+        main { padding: 30px; max-width: 800px; margin: auto; }
+        .produto { background: white; padding: 15px; margin-bottom: 10px; border-radius: 6px; }
+        button { background: #8b5a2b; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+        .mensagem { background: #d4edda; padding: 10px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Padaria da Maria</h1>
+        <a href="{% url 'inicio' %}">Início</a>
+        <a href="{% url 'produtos' %}">Produtos</a>
+        <a href="{% url 'encomendar' %}">Encomendar</a>
+    </header>
+    <main>
+        {% block conteudo %}{% endblock %}
+    </main>
+</body>
+</html>

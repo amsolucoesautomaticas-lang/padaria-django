@@ -1,0 +1,7 @@
+{% extends 'loja/base.html' %}
+{% block conteudo %}
+<h2>Bem-vindo!</h2>
+<p>Cansou de fila? Agora você pode encomendar seus pães pelo site e só passar para retirar no horário que escolher.</p>
+<p>Funcionamos de segunda a sábado, das 6h às 20h.</p>
+<a href="{% url 'encomendar' %}"><button>Fazer encomenda</button></a>
+{% endblock %}
